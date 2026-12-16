@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data and models: too big for Git. DVC versions them from v2.
+/data/
+/models/
+
+# MLflow local runs (v2)
+/mlruns/
+/mlartifacts/
+
+# Local secrets and databases
+.env
+*.db
+
+# Editors and OS
+.vscode/
+.DS_Store

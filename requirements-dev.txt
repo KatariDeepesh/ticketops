@@ -1,0 +1,9 @@
+-r requirements.txt
+
+# Data and training
+pandas==3.1.2
+huggingface_hub==2.7.0
+
+# Tests and lint
+pytest==9.2.0
+ruff==0.17.7

@@ -1,0 +1,16 @@
+[project]
+name = "ticketops"
+version = "0.1.0"
+description = "Support-ticket triage (category + priority) run as a production ML service."
+requires-python = ">=3.12"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

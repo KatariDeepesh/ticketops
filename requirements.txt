@@ -1,0 +1,3 @@
+# What the running service needs (goes into the Docker image).
+# FastAPI and friends are added in the API step.
+scikit-learn==1.10.0

@@ -1,0 +1,9 @@
+# Always LF line endings in the repo, even if a file is edited on Windows.
+* text=auto eol=lf
+
+# Binary files: never touch line endings.
+*.png binary
+*.jpg binary
+*.joblib binary
+*.pkl binary
+*.parquet binary
