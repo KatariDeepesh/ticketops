@@ -16,3 +16,12 @@ REPORTS_DIR = PROJECT_ROOT / "reports"  # metrics and plots
 
 RANDOM_SEED = 42  # same seed everywhere, so splits and training are repeatable
 TARGETS = ("category", "priority")  # what the model predicts
+
+# Source dataset on Hugging Face (synthetic tickets, CC BY-NC 4.0).
+# The revision is a commit hash, so every download gets exactly the same file.
+DATASET_REPO = "Tobi-Bueck/customer-support-tickets"
+DATASET_FILE = "aa_dataset-tickets-multi-lang-5-2-50-version.csv"
+DATASET_REVISION = "ddf1c81a5475992c4fa6752bf1e8b4e31f07bbeb"
+RAW_FILE = RAW_DIR / DATASET_FILE
+
+LANGUAGE = "en"  # we keep English tickets only
